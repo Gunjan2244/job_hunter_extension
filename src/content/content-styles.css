@@ -1,0 +1,57 @@
+/* src/content/content-styles.css */
+
+/* Notification overlay for OTP/CAPTCHA */
+.job-hunter-overlay {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999999;
+  background: linear-gradient(135deg, #0A1628 0%, #1a2942 100%);
+  border: 2px solid #FFB020;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 12px 40px rgba(255, 176, 32, 0.3);
+  max-width: 350px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.job-hunter-overlay h3 {
+  color: #FFB020;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+.job-hunter-overlay p {
+  color: #E8EAED;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Highlight detected form fields */
+.job-hunter-highlight {
+  outline: 2px solid #FFB020 !important;
+  outline-offset: 2px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    outline-color: #FFB020;
+  }
+  50% {
+    outline-color: #FF8C42;
+  }
+}
